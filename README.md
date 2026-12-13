@@ -123,3 +123,4 @@ Mari can paint and export displacement channels, including vector displacement w
 Foundry Mari is a product of Foundry, and Mari is a trademark of Foundry. Windows is a trademark of Microsoft. Feature names, file formats, and menus referenced here reflect the product as shipped to Windows artists.
 
 <!-- m:1ba7156bcb -->
+
